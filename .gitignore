@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+venv/
+env/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+# Large raw and processed datasets
+data/raw/*.txt
+data/processed/*.csv
+*.joblib
+*.pkl
+*.log
